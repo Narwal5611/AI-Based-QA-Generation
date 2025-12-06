@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic page layout */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue";
+  background: linear-gradient(180deg, #061025 0%, #071827 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+/* Card backdrop style (used by .backdrop-card) */
+.backdrop-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Gradient button fallback (used if Tailwind classes are unavailable) */
+.btn-gradient {
+  background: linear-gradient(90deg, #6f7cff 0%, #8b60ff 100%);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  padding: 0.65rem 1.25rem;
+  box-shadow: 0 8px 24px rgba(79, 70, 229, 0.18);
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+.btn-gradient:active { transform: scale(0.98); }
+.btn-gradient:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* File input label styling */
+.file-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.04);
+  color: #e6eef8;
+}
+
+/* Subtle card gradients used for question cards */
+.question-card {
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* Small responsive tweaks */
+@media (max-width: 640px) {
+  .backdrop-card {
+    padding: 1.25rem;
+  }
+}

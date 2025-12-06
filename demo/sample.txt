@@ -1,0 +1,1 @@
+This is a short sample text about computer networks. It covers OSI model layers, TCP/IP, and basic routing concepts.
